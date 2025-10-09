@@ -7,6 +7,7 @@ import java.sql.Statement;
 public class ExerciseOne {
 
     public static void main(String[] args) {
+        // Every day example is Runtime.getRuntime();
         DbSingleton instance = DbSingleton.getInstance();
         Connection c = instance.getConnection();
 
